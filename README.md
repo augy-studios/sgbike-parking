@@ -49,6 +49,8 @@ here can tell you whether a rack is currently full.
 │   ├── migrations/     Supabase SQL, run in order
 │   └── index.html
 │
+├── docs/               liquid-glass-spec.md, how the liquid glass works
+│
 └── telegram-bot/       Telethon bot, runs on a VPS in tmux
     ├── handlers/       Commands, messages and button callbacks
     ├── README.md       What it does and how to run it
@@ -70,6 +72,8 @@ here can tell you whether a rack is currently full.
   routing, plus an in page map
 - **Favourites**, saved with a star in the corner of any result
 - Seven colour themes, light and dark
+- Liquid glass header, dialogs and map controls, with a High and Low graphics
+  setting in the theme window
 - Installable PWA that keeps working offline on the last results it fetched
 - The LTA key never reaches the browser, because a serverless function holds it
 

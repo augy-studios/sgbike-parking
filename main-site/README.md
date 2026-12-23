@@ -20,6 +20,17 @@ Find LTA bicycle parking locations near you in Singapore.
 
 ---
 
+## Liquid glass
+
+The header, the dialogs, the toast, and the zoom buttons, popups and note over the
+map are liquid glass, to `docs/liquid-glass-spec.md` at the repo root: they bend the
+page behind them in Chromium, and are frosted with lit edges elsewhere. The search,
+filter and result cards are content, so they stay plain. `js/glass-page.js` and
+`liquid-glass.css` are copied from the spec unchanged; `js/glass.js` says what is
+glass here. Graphics Low in the theme window brings back the plain frosted glass.
+
+---
+
 ## Notes
 
 - Nominatim geocoding is rate-limited (1 req/sec, no API key needed for low usage)
