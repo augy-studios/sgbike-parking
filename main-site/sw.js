@@ -2,7 +2,7 @@
 // The browser compares this file byte for byte, so bump it on every change to
 // anything the site serves, however small. An unbumped version is an update
 // bar nobody ever sees.
-const CACHE = "sg-bikes-v7";
+const CACHE = "sg-bikes-v8";
 
 // Parking API responses, kept for offline use. Deliberately unversioned so a
 // reader who accepts an update does not lose the results they had offline.
@@ -23,6 +23,7 @@ const ASSETS = [
   '/js/sync.js',
   '/js/update.js',
   '/js/glass.js',
+  '/js/glass-blobs.js',
   '/js/glass-page.js',
   '/manifest.json'
 ];
