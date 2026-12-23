@@ -2,7 +2,7 @@
 // The browser compares this file byte for byte, so bump it on every change to
 // anything the site serves, however small. An unbumped version is an update
 // bar nobody ever sees.
-const CACHE = "sg-bikes-v8";
+const CACHE = "sg-bikes-v9";
 
 // Parking API responses, kept for offline use. Deliberately unversioned so a
 // reader who accepts an update does not lose the results they had offline.
@@ -81,8 +81,11 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(event.request)
       .then((response) => {
-        const clone = response.clone();
-        caches.open(API_CACHE).then((cache) => cache.put(event.request, clone));
+        // Errors are never saved, or one would be replayed offline.
+        if (response.ok) {
+          const clone = response.clone();
+          caches.open(API_CACHE).then((cache) => cache.put(event.request, clone));
+        }
         return response;
       })
       .catch(() => caches.open(API_CACHE).then((cache) => cache.match(event.request)))
